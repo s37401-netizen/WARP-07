@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Warp_Action_Data")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c377132c7722a0efb5f124f392d878d1780155f7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a6ded09c6b767a755a2c700e85580ef13bd5be45")]
 [assembly: System.Reflection.AssemblyProductAttribute("Warp_Action_Data")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Warp_Action_Data")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -8,19 +8,24 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\s37401\\.nuget\\packages\\": {}
+    "C:\\Users\\Legion\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\s37401\\WARP-07\\Warp_Action_Data\\Warp_Action_Data.csproj",
+      "projectUniqueName": "C:\\Users\\Legion\\WARP-07\\Warp_Action_Data\\Warp_Action_Data.csproj",
       "projectName": "Warp_Action_Data",
-      "projectPath": "C:\\Users\\s37401\\WARP-07\\Warp_Action_Data\\Warp_Action_Data.csproj",
-      "packagesPath": "C:\\Users\\s37401\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\s37401\\WARP-07\\Warp_Action_Data\\obj\\",
+      "projectPath": "C:\\Users\\Legion\\WARP-07\\Warp_Action_Data\\Warp_Action_Data.csproj",
+      "packagesPath": "C:\\Users\\Legion\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Legion\\WARP-07\\Warp_Action_Data\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
-        "C:\\Users\\s37401\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\Legion\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
